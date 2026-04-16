@@ -197,7 +197,6 @@ public class WebServer {
         <pre id="cleanText2"></pre>
       </div>
     </section>
-    <footer>Share this project link with anyone to run the Java similarity checker in their browser.</footer>
   </main>
   <script>
     const form = document.getElementById('compareForm');
