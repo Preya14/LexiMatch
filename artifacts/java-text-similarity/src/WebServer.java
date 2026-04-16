@@ -138,7 +138,7 @@ public class WebServer {
     button { width: 100%; border: 0; border-radius: 18px; margin-top: 20px; padding: 16px 18px; background: linear-gradient(135deg, #17212b, #0d5c91); color: white; font: inherit; font-weight: 800; cursor: pointer; box-shadow: 0 18px 38px rgba(13, 92, 145, .25); transition: transform .18s, box-shadow .18s; }
     button:hover { transform: translateY(-2px); box-shadow: 0 22px 46px rgba(13, 92, 145, .32); }
     button:disabled { opacity: .7; cursor: wait; transform: none; }
-    .results { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .results { margin-top: 28px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
     .results[hidden] { display: none; }
     .card { padding: 18px; border-radius: 22px; background: rgba(255,255,255,.68); border: 1px solid rgba(23,33,43,.11); }
     .card strong { display: block; font-size: 13px; color: #526071; margin-bottom: 8px; }
@@ -184,10 +184,6 @@ public class WebServer {
         <strong>LCS word count</strong>
         <div class="big" id="lcsCount">0</div>
       </div>
-      <div class="card">
-        <strong>Status</strong>
-        <div class="big" id="status">Ready</div>
-      </div>
       <div class="card wide">
         <strong>LCS words</strong>
         <div class="words" id="lcsWords"></div>
@@ -227,7 +223,6 @@ public class WebServer {
         const data = await response.json();
         document.getElementById('similarity').textContent = data.similarity.toFixed(2) + '%';
         document.getElementById('lcsCount').textContent = data.lcs.length;
-        document.getElementById('status').textContent = 'Done';
         document.getElementById('cleanText1').textContent = data.cleanText1 || '(empty)';
         document.getElementById('cleanText2').textContent = data.cleanText2 || '(empty)';
 
