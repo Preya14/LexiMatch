@@ -1,0 +1,10 @@
+{
+  "name": "@workspace/java-text-similarity",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "mkdir -p build && javac -d build src/*.java && java -cp build WebServer",
+    "build": "mkdir -p build && javac -d build src/*.java",
+    "serve": "java -cp build WebServer"
+  }
+}
