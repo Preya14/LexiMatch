@@ -5,6 +5,13 @@ public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
+        System.out.println("=== Plagiarism Similarity Checker (LCS Based) ===");
+        System.out.println();
+        System.out.println("Enter two texts to compare similarity.");
+        System.out.println("Example:");
+        System.out.println("Text 1: Data structures are important");
+        System.out.println("Text 2: Data structures are very important\n");
+
         System.out.println("1. Enter text manually");
         System.out.println("2. Compare text files");
         int choice = sc.nextInt();
@@ -14,10 +21,12 @@ public class Main {
         String text2 = "";
 
         if (choice == 1) {
-            System.out.println("Enter first text:");
+            System.out.println("Enter First Text:");
+            System.out.println("------------------");
             text1 = sc.nextLine();
 
-            System.out.println("Enter second text:");
+            System.out.println("\nEnter Second Text:");
+            System.out.println("------------------");
             text2 = sc.nextLine();
         } else if (choice == 2) {
             System.out.println("Enter path of first file:");
@@ -36,11 +45,11 @@ public class Main {
         List<String> lcs = LCS.findLCS(words1, words2);
         double similarity = LCS.similarity(words1, words2, lcs.size());
 
-        System.out.println("\n--- Results ---");
-        System.out.println("Text 1: " + text1);
-        System.out.println("Text 2: " + text2);
-        System.out.println("LCS Words: " + lcs);
+        System.out.println("\n===== RESULT =====");
         System.out.println("Similarity: " + String.format("%.2f", similarity) + "%");
+        System.out.println("Common Words (LCS): " + lcs);
+        System.out.println("==================");
+        System.out.println("\nNote: Higher percentage means higher similarity.");
 
         sc.close();
     }
