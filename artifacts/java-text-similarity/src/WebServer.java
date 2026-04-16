@@ -23,7 +23,7 @@ public class WebServer {
         server.createContext("/", WebServer::handleHome);
         server.setExecutor(null);
         server.start();
-        System.out.println("Java Text Similarity Checker running on port " + port);
+        System.out.println("Java Plagiarism Similarity Checker running on port " + port);
     }
 
     private static void handleHome(HttpExchange exchange) throws IOException {
@@ -118,7 +118,7 @@ public class WebServer {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Java Text Similarity Checker</title>
+  <title>Java Plagiarism Similarity Checker</title>
   <style>
     :root { color-scheme: light; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f3f0e8; color: #17212b; }
     * { box-sizing: border-box; }
@@ -158,7 +158,7 @@ public class WebServer {
       <div class="panel intro">
         <div>
           <span class="eyebrow">Java LCS Project</span>
-          <h1>Text Similarity Checker</h1>
+          <h1>Plagiarism Similarity Checker</h1>
           <p>Paste two passages and this Java program cleans the text, finds the longest common subsequence of words, and calculates a similarity percentage.</p>
         </div>
       </div>
