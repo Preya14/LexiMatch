@@ -130,8 +130,6 @@ public class WebServer {
     .eyebrow { display: inline-flex; width: fit-content; gap: 8px; align-items: center; border: 1px solid rgba(13, 92, 145, .18); background: rgba(13, 92, 145, .08); color: #0d5c91; border-radius: 999px; padding: 8px 12px; font-size: 13px; font-weight: 700; letter-spacing: .02em; }
     h1 { margin: 22px 0 16px; font-size: clamp(38px, 6vw, 72px); line-height: .92; letter-spacing: -.07em; }
     p { color: #526071; font-size: 17px; line-height: 1.7; margin: 0; }
-    .meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
-    .pill { border-radius: 999px; padding: 10px 13px; background: #17212b; color: #fff8ec; font-size: 13px; font-weight: 700; }
     .tool { padding: 26px; }
     label { display: block; font-size: 13px; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; color: #344256; margin: 0 0 9px; }
     textarea { width: 100%; min-height: 146px; resize: vertical; border: 1px solid rgba(23, 33, 43, .16); border-radius: 18px; padding: 16px; background: rgba(255,255,255,.84); color: #17212b; font: inherit; line-height: 1.5; outline: none; transition: border .2s, box-shadow .2s, transform .2s; }
@@ -162,12 +160,6 @@ public class WebServer {
           <span class="eyebrow">Java LCS Project</span>
           <h1>Text Similarity Checker</h1>
           <p>Paste two passages and this Java program cleans the text, finds the longest common subsequence of words, and calculates a similarity percentage.</p>
-        </div>
-        <div class="meta">
-          <span class="pill">Preprocessor.java</span>
-          <span class="pill">LCS.java</span>
-          <span class="pill">FileHandler.java</span>
-          <span class="pill">Main.java</span>
         </div>
       </div>
       <form class="panel tool" id="compareForm">
