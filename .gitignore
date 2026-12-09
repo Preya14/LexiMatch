@@ -53,3 +53,9 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+
+node_modules/
+build/
+dist/
+*.class
+.env

@@ -157,7 +157,6 @@ public class WebServer {
     <section class="hero">
       <div class="panel intro">
         <div>
-          <span class="eyebrow">Java LCS Project</span>
           <h1>Plagiarism Similarity Checker</h1>
           <p>Paste two passages and this Java program cleans the text, finds the longest common subsequence of words, and calculates a similarity percentage.</p>
         </div>
