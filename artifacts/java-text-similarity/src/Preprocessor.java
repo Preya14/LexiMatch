@@ -3,18 +3,16 @@ public class Preprocessor {
         if (text == null) {
             return "";
         }
-
-        text = text.toLowerCase();
-        text = text.replaceAll("[^a-zA-Z0-9 ]", "");
-        text = text.replaceAll("\\s+", " ").trim();
-        return text;
+        return text
+            .toLowerCase()
+            .replaceAll("[^a-z0-9]+", " ")
+            .trim();
     }
 
-    public static String[] toWords(String text) {
-        if (text == null || text.trim().isEmpty()) {
+    public static String[] toWords(String cleanedText) {
+        if (cleanedText == null || cleanedText.isBlank()) {
             return new String[0];
         }
-
-        return text.split(" ");
+        return cleanedText.split("\\s+");
     }
 }
